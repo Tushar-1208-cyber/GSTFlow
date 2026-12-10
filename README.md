@@ -169,3 +169,11 @@ During the first 4 weeks of launching an assisted compliance product, vanity met
 - Automated OCR pre-validation for PAN, Aadhaar, and utility bill dates before CA review.
 - WhatsApp / Email / SMS webhook notifications when stages advance or documents are flagged.
 - Role-based authentication for customers, CAs, and operations admins.
+
+---
+
+## 13. AI Development Transcript
+
+A complete, chronological record of the AI-assisted engineering process—including architecture decisions, QA audit findings, React hydration debugging, ZIP packaging, and build verification—is available in:
+
+- [docs/AI_DEVELOPMENT_TRANSCRIPT.md](docs/AI_DEVELOPMENT_TRANSCRIPT.md) ([View on GitHub](https://github.com/Tushar-1208-cyber/GSTFlow/blob/main/docs/AI_DEVELOPMENT_TRANSCRIPT.md))
